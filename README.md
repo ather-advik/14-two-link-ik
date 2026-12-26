@@ -29,6 +29,4 @@ The tests cover reference values and input checks. They are useful regression ch
 
 Link lengths and target coordinates are in metres; returned angles are radians. Targets outside the reachable annulus raise ValueError. Joint limits, obstacles, dynamics, and alternate branch selection are not modeled.
 
-## Development note
-
-AI assistance contributed to parts of the implementation, tests, and documentation. This is an experimental educational project; review the code and assumptions before relying on it. The repository license is in [LICENSE](LICENSE).
+## Development note This is an experimental educational project; review the code and assumptions before relying on it. The repository license is in [LICENSE](LICENSE).
