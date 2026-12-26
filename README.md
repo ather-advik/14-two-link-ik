@@ -12,7 +12,7 @@ From the repository root in PowerShell:
 
 ```powershell
 $env:PYTHONPATH = "src"
-py -m two_link_ik "{"x_m":1,"y_m":1,"l1_m":1,"l2_m":1}"
+py -m two_link_ik '{"x_m":1,"y_m":1,"l1_m":1,"l2_m":1}'
 ```
 
 The example is a reference calculation, not a measurement. The public function can also be imported directly from the package shown in `src/`.
